@@ -40,7 +40,7 @@ The rest of the stack (Fastify, Prisma, PostgreSQL, React, RBAC) I delivered wit
 
 **2024–2025 · Senior Staff Engineer**
 
-Pass App is an AI-powered crypto finance platform — trade, earn, and discover alpha with your personal onchain copilot. Built across the AI layer, transaction infrastructure, and DevSecOps pipeline on a 9-service TypeScript microservices backend.
+Pass App is an AI-enabled crypto finance platform — trade, earn, and discover alpha with your personal onchain copilot. Built across the AI layer, transaction infrastructure, and DevSecOps pipeline on a 9-service TypeScript microservices backend.
 
 The hard problem was personalised AI companions. Crypto is a domain where a generic chatbot gives wrong answers and users notice immediately. Designed 6 distinct agents — each with a structured persona, communication style, and domain knowledge scope. Users pick their agent; the system captures their risk tolerance and investment timeframe as preference signals, enforces per-user message limits through Redis, and keeps LLM costs bounded without touching the hot path. Prompt engineering and structured output validation were part of the job, not an afterthought.
 

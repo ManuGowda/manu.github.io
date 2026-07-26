@@ -8,10 +8,10 @@
           <span class="tl-org">Femsure</span>
           <span class="tl-role">Founding Engineer</span>
         </div>
-        <div class="tl-date">Feb 2026 – Present</div>
+        <div class="tl-date">Feb 2026 – June 2026</div>
       </div>
       <div class="tl-location">Berlin, Germany · On-site</div>
-      <div class="tl-desc">Re-architected a prototype into a production-grade React/TypeScript frontend and Fastify/Prisma backend with multi-schema PostgreSQL and RBAC. Built the core insurance comparison engine processing German statutory health insurance rules. Designed a 4-step insurance switch workflow with lead capture, CRM integration, and AI-powered benefit extraction. Created an AI marketing automation platform generating content across 6 languages.</div>
+      <div class="tl-desc">Re-architected a prototype into a production-grade React/TypeScript frontend and Fastify/Prisma backend with multi-schema PostgreSQL and RBAC. Built the core insurance comparison engine processing German statutory health insurance rules. Designed a 4-step insurance switch workflow with lead capture, CRM integration, and AI-enabled benefit extraction. Created an AI marketing automation platform generating content across 6 languages.</div>
     </div>
   </div>
 
@@ -130,12 +130,12 @@
       <div class="tl-header">
         <div class="tl-title">
           <span class="tl-org">MSIT Berlin</span>
-          <span class="tl-role">Professional Certification in Cyber Security</span>
+          <span class="tl-role">AI Cyber Security Program</span>
         </div>
-        <div class="tl-date">Jun 2025 – Jan 2026</div>
+        <div class="tl-date">Jun 2025 – Aug 2026</div>
       </div>
       <div class="tl-location">Berlin, Germany</div>
-      <div class="tl-desc">Thesis: Encrypted Traffic Classification using Transformer Models, supervised by Toon Joo Wee.</div>
+      <div class="tl-desc">Threat Intelligence Analyst, supervised by Toon Joo Wee.</div>
     </div>
   </div>
 

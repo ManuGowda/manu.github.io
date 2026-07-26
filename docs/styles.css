@@ -715,16 +715,16 @@ footer a:hover {
 }
 
 .tl-org {
-  font-size: 13.5px;
-  font-weight: 700;
-  color: var(--text);
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--text-muted);
   font-family: var(--font);
 }
 
 .tl-role {
-  font-size: 13px;
-  font-weight: 400;
-  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
   font-family: var(--font);
 }
 
